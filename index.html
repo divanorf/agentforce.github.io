@@ -41,5 +41,30 @@
       <br />
       <input type="submit" value="Google Search" />
     </form>
+        <p><b>START SALESFORCE CODE</b></p>
+    <script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
+
+			embeddedservice_bootstrap.init(
+				'00DgK000007WVHZ',
+				'ExternalSiteGithub',
+				'https://orgfarm-2cd475003a-dev-ed.develop.my.site.com/ESWExternalSiteGithub1761274689570',
+				{
+					scrt2URL: 'https://orgfarm-2cd475003a-dev-ed.develop.my.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://orgfarm-2cd475003a-dev-ed.develop.my.site.com/ESWExternalSiteGithub1761274689570/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
+        <p><b>END SALESFORCE CODE</b></p>
+
+
+    
   </body>
 </html>
